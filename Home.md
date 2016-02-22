@@ -5,7 +5,7 @@ This wiki holds documentation that isn't bound to a specific version of Angular 
 
 
 ### For ASF developers
-Architecture of angular schema form: <https://github.com/json-schema-form/angular-schema-form/blob/development/docs/index.md>
+Architecture of angular schema form: <Architecture >
 
 
 
