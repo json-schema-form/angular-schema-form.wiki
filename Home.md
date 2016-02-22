@@ -1,4 +1,4 @@
-## Welcome to the angular-schema-form wiki!
+**Welcome to the angular-schema-form wiki!**
 
 This wiki holds documentation that isn't bound to a specific version of Angular Schema Form(ASF), like guides and articles on anything ASF. 
 
