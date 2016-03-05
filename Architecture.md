@@ -21,7 +21,7 @@ Basically it is a pipe line:
 
 ## The form definitions
 There are roughly speaking two kinds of form definition: the one we get from the user, and the
-parsed and enhanced version we call the canonical form definition. The latter is what we loop
+parsed and enhanced version we call the *canonical form definition*. The latter is what we loop
 over in the builder to build the DOM Nodes.
 
 It's easier to explain with some examples:
@@ -110,7 +110,7 @@ field.
 
 And even though there where a third property in the JSON Schema, "deleted", it didn't pop up in the
 final form. This is very much design. We like to support having form that only describe a part of a
-larger schema. This is ofter very useful, for instance you can have one schema that covers the
+larger schema. This is often very useful, for instance you can have one schema that covers the
 validation of a "user" object but display it in a series of forms in a wizard or on several tabs etc.
 
 As you can see this is a much nicer format for our builder to loop over and build a form from.
@@ -164,7 +164,19 @@ function merge(schema, form) {
 }
 ```
 
-You might have realized that we have a problem here: *$ref*. To properly support $ref's in the
+### Form keys and the lookup
+One key part here is the `lookup` object. It maps from the form key (in string form), to the default options 
+from the schema.
+
+#### Small digression into key format
+Keys are in their simple form "dot notated", i.e. as you would wite in javascript. For example `'user.address.street'`. To support keys that have hyphen, period, etc (AKA complex keys), the `sfPath` 
+service uses ObjectPath lib (https://github.com/mike-marcacci/objectpath) to transform it into a form 
+with brackets. So `'user.address.street'` becomes `'["user"]["address"]["street"]'`. 
+
+#### Keys in lookup
+Keys in the `lookup` mapping object are built while recursively traversing the schema. This has several ramifications  
+
+You might have realized that we have a problem here: `$ref`. To properly support $ref's in the
 schema we can't keep merging like this. The problem is that $ref's can make a schema circular and
 therefor we end up in an infinite loop!  
 
