@@ -174,15 +174,45 @@ service uses ObjectPath lib (https://github.com/mike-marcacci/objectpath) to tra
 with brackets. So `'user.address.street'` becomes `'["user"]["address"]["street"]'`. 
 
 #### Keys in lookup
-Keys in the `lookup` mapping object are built while recursively traversing the schema. This has several ramifications  
+Keys in the `lookup` mapping object are built while recursively traversing the schema. This has several ramifications. Simple objects in a schema has a straight up mapping to the ordinary bracket notation 
+key format. 
 
+For example: 
+```js
+{
+  "type": "object",
+  "properties": {
+    "user": {
+      "type": "object",
+      "properties": {
+        "address": {
+          "type": "object",
+          "properties: {
+            "street": {
+              "type": "string"
+            }   
+          }
+        }
+      }
+    }  
+  }
+}
+```
+
+The key "[user]['address']['street']" is easy to calculate from this. 
+
+*But what about arrays?* 
+Well then, to support arrays we have the JSON forms inspired notation of empty brackets to denote an array
+, i.e. `user.addresses[].street`. 
+
+This notation feels quite natural and feels "array like". A problem here is that to support `anyOf` and `oneOf` we need a similar notation, but none is not really "natural". 
+
+#### $refs can't fit in this model and what we need to do
 You might have realized that we have a problem here: `$ref`. To properly support $ref's in the
 schema we can't keep merging like this. The problem is that $ref's can make a schema circular and
 therefor we end up in an infinite loop!  
 
-This means we need to not create a default form definition and instead only look up
-in the schema each part as we loop over and normalize the user supplied form definition.
+## The future
+To solve `$ref` support we need to change the pipeline. Instead of creating defaults from the schema first we need to create them on the fly while traversing the user supplied form definition. 
 
-(At the same time we probably should rewrite it in vanilla js so it can be reused outside of
- angular.)
- 
+We should also consider how we can change the key notation to support more than just arrays. It was there to be compatible with JSON Form, but that is no longer an issue IMHO.  
