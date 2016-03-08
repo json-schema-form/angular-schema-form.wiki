@@ -46,6 +46,9 @@ How should this all come together? Should it be in it's own git repo? I, davidlg
 * Leave wrapping providers and factory functions in `angular-schema-form`
 * Use webpack to include `schema-form` into `angular-schema-form` so that the distributed files include core and doesn't need to included by the user as a separate dependency. This implies we need to upgrade `angular-schema-form` to ES2015 as well, but that shouldn't be a problem.
 
+# Other blue sky ideas
+Just some thoughts on what we *could* do.
+
 ## Futureproofing
 So that ain't enough you say? You want it even more vanilla JS? We'll an argument could be made for making a version, with decorator and all, that is entirely in plain javascript without any framework. This has a couple of advantages:
 
@@ -62,7 +65,7 @@ The disadvantages being also quite large:
 * Some form options are angular specific (ngModelOptions, $asyncValidators etc) and would not be supported, but maybe we could have the same functionality under different names. 
 * Probably a lot of work to get functionality on par with angular version.
 
-## Other blue sky ideas
+## incremental dom
 The builder today just builds a the DOM using ordinary HTML templates (that just happens to have angular code in them) and standard DOM manipulations. It would be possible to do a version that instead uses https://github.com/google/incremental-dom. This probably wouldn't speed up the initial rendering, but could be a real boon in re-rendering speed. 
 
 Coupled with a plain JS decorator maybe? The decorators templates would need to be written in something that compiles to incremental dom, like JSX or superviews.js, the latter being basically HTML seems like a good choice.
