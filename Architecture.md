@@ -215,4 +215,4 @@ therefor we end up in an infinite loop!
 ## The future
 To solve `$ref` support we need to change the pipeline. Instead of creating defaults from the schema first we need to create them on the fly while traversing the user supplied form definition. 
 
-We should also consider how we can change the key notation to support more than just arrays. It was there to be compatible with JSON Form, but that is no longer an issue IMHO.  
+We should also consider how we can change the key notation to support more than just arrays. It was there to be compatible with JSON Form, but that is no longer an issue IMHO. A bit ironically, but we could probably get rid of the array notation completely since if we wanted to we could use the schema to infer where the arrays are when creating whatever we bind the form against. But `anyOf` or `oneOf` is harder since you like to give the user a method to say "given the third schema of the anyOf schemas I like you to use this form definitions". Something like `"user.address{2}.street"` could be used.  
