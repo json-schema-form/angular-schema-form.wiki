@@ -187,7 +187,7 @@ For example:
       "properties": {
         "address": {
           "type": "object",
-          "properties: {
+          "properties": {
             "street": {
               "type": "string"
             }   
