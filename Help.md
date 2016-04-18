@@ -2,12 +2,15 @@ If you need help with Angular Schema Form(ASF), this is the place for you!
 
 What are my options if I feel I need help?
 
-### I don't understand the documentation
-The prerequisite for understanding the ASF [documentation](https://github.com/json-schema-form/angular-schema-form/blob/development/docs/index.md) is that you have a basic understanding of [AngularJS](https://angularjs.org/) and [JSON Schema](http://json-schema.org/).<br />
-So if you understand that, and still cannot understand the documentation of ASFDS, it is probably not your fault. Please create an issue [in the proper repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F in those cases.<br />
+### I can't find the documentation
+The documentation is [separated into different areas](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F).
+
+### I don't understand
+I make sure that that you have a basic understanding of its prerequisites, they should be stated in the beginning of the documentation.<br />
+So if you understand those, and still cannot understand the documentation, it is probably not your fault. Please create an issue in the [proper repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F).<br />
 
 ### I have a question
-If you have a question and cannot find an answer for it in the documentation below, [please find out what repo you should direct it to](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and register an issue there.<br />
+If you have a question and cannot find an answer for it in the documentation or in other issues, [please find out what repo you should direct it to](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and register an issue there.<br />
 Questions and their answers have great value for the community.
 
 ### I have found a bug 
