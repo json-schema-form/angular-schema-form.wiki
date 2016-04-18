@@ -34,11 +34,11 @@ This level deals with the user experience and visuals of the implementation:
 * X looks like crap, is misaligned and frankly, that color choice it awful!
 * Wouldn't it be cool if you could reorder that by dragging there?
 
-[Create a new issue](https://github.com/json-schema-form/angular-schema-form-bootstrap/issues/new)  
-[Documentation](https://github.com/json-schema-form/angular-schema-form-bootstrap/wiki/Documentation)  
-[Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form-bootstrap)
-
-
+[Create a new issue (bootstrap)](https://github.com/json-schema-form/angular-schema-form-bootstrap/issues/new) [Create a new issue (material)](https://github.com/json-schema-form/angular-schema-form-material/issues/new)   
+[Documentation (bootstrap)](https://github.com/json-schema-form/angular-schema-form-bootstrap/wiki/Documentation) 
+[Documentation (material)](https://github.com/json-schema-form/angular-schema-form-material/wiki/Documentation)  
+[Gitter discussion (bootstrap)](https://gitter.im/json-schema-form/angular-schema-form-bootstrap) 
+[Gitter discussion (material)](https://gitter.im/json-schema-form/angular-schema-form-material)
 
 
 
