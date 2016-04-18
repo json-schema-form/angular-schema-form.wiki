@@ -5,7 +5,7 @@ We won't kill you if you ask a question in the wrong place, but we will try and 
  
 ###[JSON SCHEMA FORM](https://github.com/json-schema-form/json-schema-form)
 
-This level deals with the form or the form standard. 
+This level deals with creating the form or the form standard. 
 For example:
 * how do I create a field set?
 * I not understand how I map an form array field to the correct object property? object[].property?
@@ -13,14 +13,6 @@ For example:
 [Create a new issue](https://github.com/json-schema-form/json-schema-form/issues/new)  
 [Documentation](https://github.com/json-schema-form/json-schema-form/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/json-schema-form)
-
-###[JSON SCHEMA FORM CORE](https://github.com/json-schema-form/json-schema-form-core)
-
-This level deals with what internal mechanics of all java script implementations of JSON Schema Form. As React-Schema-form or Angular-Schema-Form. It is not likely that this is the right place for a user of the framework, only its core developers.
-
-[Create a new issue](https://github.com/json-schema-form/json-schema-form-core/issues/new)  
-[Documentation](https://github.com/json-schema-form/json-schema-form-core/wiki/Documentation)  
-[Gitter discussion](https://gitter.im/json-schema-form/json-schema-form-core)
 
 ###[ANGULAR SCHEMA FORM](https://github.com/json-schema-form/angular-schema-form)
 
@@ -43,3 +35,15 @@ This level deals with the user experience and visuals of the implementation:
 [Create a new issue](https://github.com/json-schema-form/angular-schema-form-bootstrap/issues/new)  
 [Documentation](https://github.com/json-schema-form/angular-schema-form-bootstrap/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form-bootstrap)
+
+
+
+
+
+###Likely not here: [JSON SCHEMA FORM CORE](https://github.com/json-schema-form/json-schema-form-core)
+
+This level deals with what internal mechanics of all java script implementations of JSON Schema Form. As React-Schema-form or Angular-Schema-Form. It is not likely that this is the right place for a user of the framework, only its core developers.
+
+[Create a new issue](https://github.com/json-schema-form/json-schema-form-core/issues/new)  
+[Documentation](https://github.com/json-schema-form/json-schema-form-core/wiki/Documentation)  
+[Gitter discussion](https://gitter.im/json-schema-form/json-schema-form-core)
