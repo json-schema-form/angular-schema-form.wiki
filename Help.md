@@ -7,11 +7,11 @@ The prerequisite for understanding the ASF [documentation](https://github.com/js
 So if you understand that, and still cannot understand the documentation of ASFDS, it is probably not your fault. [Please create an issue](https://github.com/json-schema-form/angular-schema-form/issues/new) in those cases.<br />
 
 ### I have a question
-If you have a question and cannot find an answer for it in the documentation below, [please create an issue](https://github.com/json-schema-form/angular-schema-form/issues/new)).<br />
+If you have a question and cannot find an answer for it in the documentation below, [please find out what repo you should direct it to](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and register an issue there.<br />
 Questions and their answers have great value for the community.
 
 ### I have found a bug 
-[Please create an issue](https://github.com/json-schema-form/angular-schema-form/issues/new).
+That is not good! But [please find out what is the right repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and create an issue there.
 Be sure to provide ample information, remember that any help won't be better than your explanation. 
 
 Unless something is obviously wrong, you are likely to be asked to provide a [plunkr](http://plnkr.co/) or gitter example, displaying the erroneous behaviour.
