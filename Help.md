@@ -3,7 +3,7 @@ If you need help with Angular Schema Form(ASF), this is the place for you!
 What are my options if I feel I need help?
 
 ### I can't find the documentation
-The documentation is [separated into different areas](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F).
+The documentation is [separated into different areas](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F).
 
 ### I don't understand
 I make sure that that you have a basic understanding of its prerequisites, they should be stated in the beginning of the documentation.<br />
