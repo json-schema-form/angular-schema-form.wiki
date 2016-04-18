@@ -11,7 +11,7 @@ For example:
 * I not understand how I map an form array field to the correct object property? object[].property?
 
 [Create a new issue](https://github.com/json-schema-form/json-schema-form/issues/new)  
-[Documentation](https://github.com/json-schema-form/json-schema-form/wiki/Documentation)
+[Documentation](https://github.com/json-schema-form/json-schema-form/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/json-schema-form)
 
 ###[JSON SCHEMA FORM CORE](https://github.com/json-schema-form/json-schema-form-core)
@@ -19,7 +19,7 @@ For example:
 This level deals with what internal mechanics of all java script implementations of JSON Schema Form. As React-Schema-form or Angular-Schema-Form. It is not likely that this is the right place for a user of the framework, only its core developers.
 
 [Create a new issue](https://github.com/json-schema-form/json-schema-form-core/issues/new)  
-[Documentation](https://github.com/json-schema-form/json-schema-form-core/wiki/Documentation)
+[Documentation](https://github.com/json-schema-form/json-schema-form-core/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/json-schema-form-core)
 
 ###[ANGULAR SCHEMA FORM](https://github.com/json-schema-form/angular-schema-form)
@@ -31,7 +31,7 @@ This level deals with the Angular implementation.
 
 
 [Create a new issue](https://github.com/json-schema-form/angular-schema-form/issues/new)  
-[Documentation](https://github.com/json-schema-form/angular-schema-form/wiki/Documentation)
+[Documentation](https://github.com/json-schema-form/angular-schema-form/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form
 
 ###[ANGULAR SCHEMA FORM BOOTSTRAP](https://github.com/json-schema-form/angular-schema-form-bootstrap)/[ANGULAR SCHEMA FORM MATERIAL](https://github.com/json-schema-form/angular-schema-form-material)
@@ -41,5 +41,5 @@ This level deals with the user experience and visuals of the implementation:
 * Wouldn't it be cool if you could reorder that by dragging there?
 
 [Create a new issue](https://github.com/json-schema-form/angular-schema-form-bootstrap/issues/new)  
-[Documentation](https://github.com/json-schema-form/angular-schema-form-bootstrap/wiki/Documentation)
+[Documentation](https://github.com/json-schema-form/angular-schema-form-bootstrap/wiki/Documentation)  
 [Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form-bootstrap
