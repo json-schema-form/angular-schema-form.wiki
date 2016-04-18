@@ -2,7 +2,7 @@ Because we want to make the concept of combining JSON, a JSON Schema, and a form
 
 If you have a questions, an issue, a bug or something you want to talk about, theses are the repos to check out.
 
-*(We won't kill you if you ask a question in the wrong place, but we will try and direct you to the correct place. If someone still kills you, be informed that it was likely unintentional. :-) )*
+*(We won't kill you if you ask a question in the wrong place, but we will try and direct you to the correct place. If someone still kills you, please be informed that it was likely unintentional. :-) )*
  
 ###[JSON SCHEMA FORM](https://github.com/json-schema-form/json-schema-form)
 
