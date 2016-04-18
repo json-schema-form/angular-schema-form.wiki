@@ -10,6 +10,7 @@ This level deals with creating the form or the form standard.
 For example:
 * how do I create a field set?
 * I not understand how I map an form array field to the correct object property? object[].property?
+* What are the fields in a titleMap?
 
 [Create a new issue](https://github.com/json-schema-form/json-schema-form/issues/new)  
 [Documentation](https://github.com/json-schema-form/json-schema-form/wiki/Documentation)  
@@ -17,11 +18,11 @@ For example:
 
 ###[ANGULAR SCHEMA FORM](https://github.com/json-schema-form/angular-schema-form)
 
-This level deals with the Angular implementation.
+This level deals with the Angular implementation:
 * how do I map this to my controller?
 * my parameter is set in the schema for directive, but nothing happens?
 * my callback doesn't trigger the code, and it is in the correct scope?
-
+* my custom behaviour doesn't work.
 
 [Create a new issue](https://github.com/json-schema-form/angular-schema-form/issues/new)  
 [Documentation](https://github.com/json-schema-form/angular-schema-form/wiki/Documentation)  
