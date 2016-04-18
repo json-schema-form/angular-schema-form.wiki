@@ -1,7 +1,7 @@
 Because we want to make the concept of combining JSON, a JSON Schema, and a form to make a UI something for all languages and all platforms, there is an architecture of repositories where it is more correct to file issues.
 
 If you have a questions, an issue, a bug or something you want to talk about, theses are the repos to check out.
-We won't kill you if you ask a question in the wrong place, but we will direct you to the correct place.
+We won't kill you if you ask a question in the wrong place, but we will try and direct you to the correct place.
  
 ###[JSON SCHEMA FORM](https://github.com/json-schema-form/json-schema-form)
 
