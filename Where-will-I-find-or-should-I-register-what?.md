@@ -18,9 +18,9 @@ For example:
 
 ###[ANGULAR SCHEMA FORM](https://github.com/json-schema-form/angular-schema-form)
 
-This level deals with the Angular implementation:
+This level deals not with the form, but with the Angular implementation:
 * how do I map this to my controller?
-* my parameter is set in the schema for directive, but nothing happens?
+* my parameter is set in the schemaForm directive, but nothing happens?
 * my callback doesn't trigger the code, and it is in the correct scope?
 * my custom behaviour doesn't work.
 
