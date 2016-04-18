@@ -43,7 +43,3 @@ Gitter discussion [bootstrap](https://gitter.im/json-schema-form/angular-schema-
 ###Likely not here: [JSON SCHEMA FORM CORE](https://github.com/json-schema-form/json-schema-form-core)
 
 This level deals with what internal mechanics of all java script implementations of JSON Schema Form. As React-Schema-form or Angular-Schema-Form. It is not likely that this is the right place for a user of the framework, only its core developers.
-
-[Create a new issue](https://github.com/json-schema-form/json-schema-form-core/issues/new)  
-[Documentation](https://github.com/json-schema-form/json-schema-form-core/wiki/Documentation)  
-[Gitter discussion](https://gitter.im/json-schema-form/json-schema-form-core)
