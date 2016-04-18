@@ -1,6 +1,5 @@
 
 First, as there has been a rather intensive period of planning and change, as there have been important new developments for the project.
-Lets get into those first(the normal front page continues below):
 
 The json-schema-form standard
 -----------------------------
