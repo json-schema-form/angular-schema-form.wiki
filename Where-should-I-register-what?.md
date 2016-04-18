@@ -32,7 +32,7 @@ This level deals with the Angular implementation.
 
 [Create a new issue](https://github.com/json-schema-form/angular-schema-form/issues/new)  
 [Documentation](https://github.com/json-schema-form/angular-schema-form/wiki/Documentation)  
-[Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form
+[Gitter discussion](https://gitter.im/json-schema-form/angular-schema-form]
 
 ###[ANGULAR SCHEMA FORM BOOTSTRAP](https://github.com/json-schema-form/angular-schema-form-bootstrap)/[ANGULAR SCHEMA FORM MATERIAL](https://github.com/json-schema-form/angular-schema-form-material)
 
