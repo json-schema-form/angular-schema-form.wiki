@@ -7,14 +7,14 @@ The documentation is [separated into different areas](https://github.com/json-sc
 
 ### I don't understand
 I make sure that that you have a basic understanding of its prerequisites, they should be stated in the beginning of the documentation.<br />
-So if you understand those, and still cannot understand the documentation, it is probably not your fault. Please create an issue in the [proper repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F).<br />
+So if you understand those, and still cannot understand the documentation, it is probably not your fault. Please create an issue in the [proper repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F).<br />
 
 ### I have a question
-If you have a question and cannot find an answer for it in the documentation or in other issues, [please find out what repo you should direct it to](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and register an issue there.<br />
+If you have a question and cannot find an answer for it in the documentation or in other issues, [please find out what repo you should direct it to](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F) and register an issue there.<br />
 Questions and their answers have great value for the community.
 
 ### I have found a bug 
-That is not good! But bugs are for fixing, so please [find out what is the right repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F) and create an issue there.
+That is not good! But bugs are for fixing, so please [find out what is the right repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F) and create an issue there.
 Be sure to provide ample information, remember that any help won't be better than your explanation. 
 
 Unless something is obviously wrong, you are likely to be asked to provide a [plunkr](http://plnkr.co/) or gitter example, displaying the erroneous behaviour.
@@ -25,10 +25,10 @@ And you can then easily fork and provide as an example.<br />
 You will answers and resolutions way quicker, also, many other open source projects require it.</i>
 
 ### I have a feature request
-Good stuff! Please create an issue [in the right repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F)!  
+Good stuff! Please create an issue [in the right repo](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F)!  
 (features are more likely to be added the more users they seem to benefit)
 
 ### I want to discuss ASF or reach out to the developers, or other ASF users
 Gitter is good for when you want to talk, but perhaps doesn't feel that the discussion has to be indexed for posterity.
 
-However, different subjects [belong to different repos](https://github.com/json-schema-form/angular-schema-form/wiki/Where-should-I-register-what%3F).
+However, different subjects [belong to different repos](https://github.com/json-schema-form/angular-schema-form/wiki/Where-will-I-find-should-I-register-what%3F).
